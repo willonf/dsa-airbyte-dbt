@@ -1,0 +1,32 @@
+[0m18:25:25.965874 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3c71ad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3b2ac10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3b29fd0>]}
+
+
+============================== 18:25:25.985994 | 778414b8-a00e-43db-b59e-6cb53f77f118 ==============================
+[0m18:25:25.985994 [info ] [MainThread]: Running with dbt=1.9.1
+[0m18:25:25.986675 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': '/root/.dbt', 'log_path': 'logs', 'debug': 'False', 'version_check': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'invocation_command': 'dbt init projetodsa', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m18:25:26.003783 [warn ] [MainThread]: [ConfigFolderDirectory]: Unable to parse logging event dictionary. Failed to parse dir field: expected string or bytes-like object, got 'PosixPath'.. Dictionary: {'dir': PosixPath('/root/.dbt')}
+[0m18:25:26.004311 [info ] [MainThread]: Creating dbt configuration folder at 
+[0m18:25:26.005700 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.11/site-packages/dbt/include/starter_project
+[0m18:25:26.009977 [info ] [MainThread]: 
+Your new dbt project "projetodsa" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m18:25:26.010190 [info ] [MainThread]: Setting up your profile.
+[0m18:26:55.187250 [info ] [MainThread]: Profile projetodsa written to /root/.dbt/profiles.yml using target's profile_template.yml and your supplied values. Run 'dbt debug' to validate the connection.
+[0m18:26:55.201666 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 89.26998, "process_in_blocks": "176064", "process_kernel_time": 0.559399, "process_mem_max_rss": "120340", "process_out_blocks": "2868", "process_user_time": 0.722881}
+[0m18:26:55.204745 [debug] [MainThread]: Command `dbt init` succeeded at 18:26:55.204585 after 89.27 seconds
+[0m18:26:55.205722 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3b7ba50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3b35810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0xffffa3e5a310>]}
+[0m18:26:55.206342 [debug] [MainThread]: Flushing usage events
+[0m18:26:56.470999 [debug] [MainThread]: An error was encountered while trying to flush usage events

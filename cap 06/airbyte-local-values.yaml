@@ -1,0 +1,5 @@
+global:
+  jobs:
+    kube:
+      localVolume:
+        enabled: true
